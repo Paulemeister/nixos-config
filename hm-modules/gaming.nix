@@ -38,6 +38,8 @@ in
         }
         ".local/share/bottles"
         ".local/share/PrismLauncher"
+        ".config/r2modman"
+        ".config/r2modmanPlus-local"
       ];
     })
   ]);
