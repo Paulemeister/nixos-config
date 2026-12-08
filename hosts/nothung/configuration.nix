@@ -62,7 +62,6 @@ in
     rgb.enable = false;
   };
 
-  boot.initrd.systemd.enable = true;
   boot.plymouth = {
     enable = true;
     extraConfig = ''
@@ -74,11 +73,6 @@ in
   systemd.tmpfiles.rules = [
     "L /run/gdm/.config/monitors.xml - - - - ${monitorsxml}"
   ];
-
-  services.desktopManager.gnome.extraGSettingsOverrides = ''
-    [org.gnome.mutter]
-    experimental-features=['scale-monitor-framebuffer']
-  '';
 
   services.power-profiles-daemon.enable = true;
   services.logind.settings.Login = {
@@ -95,10 +89,6 @@ in
   networking.firewall.checkReversePath = false;
 
   services.flatpak.enable = true;
-
-  services.journald = {
-    extraConfig = "SystemMaxUse=1G";
-  };
 
   hardware.graphics = {
     enable = true;

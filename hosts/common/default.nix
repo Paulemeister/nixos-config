@@ -43,9 +43,7 @@ in
 
       security.polkit.enable = lib.mkDefault cfg.gui;
 
-      services.journald = {
-        extraConfig = "SystemMaxUse=1G";
-      };
+      services.journald.settings.Journal.SystemMaxUse = "1G";
       boot.loader.systemd-boot.configurationLimit = 10;
     }
     (mkIf cfg.gui {

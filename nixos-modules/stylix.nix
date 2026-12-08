@@ -13,6 +13,7 @@ in
 {
   config = mkIf cfg.stylix.enable {
     stylix = {
+      targets.gnome.enable = false;
       enable = true;
       polarity = "dark";
       image = cfg.stylix.wallpaper;

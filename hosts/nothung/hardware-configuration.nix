@@ -30,7 +30,6 @@
 
   boot.initrd.luks.devices."cryptroot" = {
     device = "/dev/disk/by-uuid/5f9431fb-0f34-4f2a-a2f1-21fdcceabb17";
-    preLVM = true;
   };
 
   fileSystems."/" = {
@@ -56,6 +55,7 @@
     device = "/dev/disk/by-uuid/1745a6bf-d73e-4b49-a6fa-4f55aa1687fa";
     fsType = "ext4";
     neededForBoot = true;
+    options = [ "x-systemd.device-timeout=infinity" ];
   };
 
   swapDevices = [

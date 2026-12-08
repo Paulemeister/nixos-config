@@ -207,13 +207,6 @@ in
           "org/gnome/settings-daemon/plugins/housekeeping" = {
             donation-reminder-enabled = lib.mkDefault false;
           };
-          # Fractional Scaling
-          "org/gnome/mutter" = {
-            experimental-features = lib.mkDefault [
-              "scale-monitor-framebuffer"
-              "xwayland-native-scaling"
-            ];
-          };
           # Nautilus
           "org/gnome/nautilus/preferences" = {
             default-folder-viewer = "list-view";
