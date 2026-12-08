@@ -33,6 +33,7 @@ in
         python312
         godot
         uv
+        pixi
         gh
         nixd # nix language server
         nixfmt # nix formatter
