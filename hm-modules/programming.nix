@@ -24,6 +24,8 @@ in
         ".vscode"
         ".vscode-shared"
         ".config/Code"
+        ".local/share/DBeaver"
+        ".local/share/DBeaverData"
       ];
     })
     {
