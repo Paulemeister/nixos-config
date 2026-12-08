@@ -33,7 +33,7 @@ in
       gnome = {
         popBorderSize = 0;
       };
-      hyprland.enable = false;
+      hyprland.enable = true;
     };
   };
 
@@ -42,8 +42,6 @@ in
   # package = pkgs.ollama-rocm;
   # rocmOverrideGfx = "10.3.0";
   # };
-
-  services.scx-loader.enable = true;
 
   services.xserver.videoDrivers = [ "amdgpu" ];
 
