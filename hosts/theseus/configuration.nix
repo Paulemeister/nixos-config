@@ -43,7 +43,7 @@ in
   # rocmOverrideGfx = "10.3.0";
   # };
 
-  services.scx.enable = true;
+  services.scx-loader.enable = true;
 
   services.xserver.videoDrivers = [ "amdgpu" ];
 
