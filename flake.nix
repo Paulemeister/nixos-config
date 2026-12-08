@@ -32,10 +32,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    hyprexpo = {
-      url = "github:colonelpanic8/hyprexpo";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # hyprexpo = {
+    #   url = "github:colonelpanic8/hyprexpo";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
 
     pdfcat = {
       url = "github:paulemeister/pdfcat-nix";
@@ -117,7 +117,7 @@
               nixpkgs.overlays = [
                 inputs.sidewinderd.overlays.default
                 inputs.hyprcorners.overlays.default
-                inputs.hyprexpo.overlays.default
+                # inputs.hyprexpo.overlays.default
               ];
             }
           ];

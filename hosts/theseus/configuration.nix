@@ -33,7 +33,7 @@ in
       gnome = {
         popBorderSize = 0;
       };
-      hyprland.enable = true;
+      hyprland.enable = false;
     };
   };
 
