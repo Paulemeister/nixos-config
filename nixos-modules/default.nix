@@ -16,6 +16,7 @@ in
     ./dns.nix
     ./gaming.nix
     ./nix-settings.nix
+    ./printing.nix
     ./phone-control.nix
     ./programs.nix
     ./rgb.nix

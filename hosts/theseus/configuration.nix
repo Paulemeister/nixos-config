@@ -97,9 +97,6 @@ in
   # Configure console keymap
   console.useXkbConfig = true;
 
-  # Enable CUPS to print documents.
-  services.printing.enable = false;
-
   security.rtkit.enable = true;
 
   # Enable touchpad support (enabled default in most desktopManager).

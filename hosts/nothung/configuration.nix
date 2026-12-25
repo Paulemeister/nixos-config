@@ -60,6 +60,7 @@ in
     stylix.wallpaper = "${self}/misc/nothung_wallpaper.jpg";
     tailscale.enable = true;
     rgb.enable = false;
+    printing.enable = true;
   };
 
   boot.plymouth = {
@@ -136,8 +137,6 @@ in
   console.useXkbConfig = true;
 
   # Enable CUPS to print documents.
-  services.printing.enable = false;
-
   security.rtkit.enable = true;
 
   # Enable touchpad support (enabled default in most desktopManager).

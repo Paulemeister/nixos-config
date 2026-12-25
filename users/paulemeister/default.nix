@@ -29,6 +29,7 @@ in
           "input"
           "audio"
           "i2c"
+          "lpadmin"
         ];
         hashedPasswordFile = "/persist/passwords/paulemeister";
       };
