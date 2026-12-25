@@ -69,6 +69,7 @@
         ".local/share/quick-webapps"
         ".config/Moonlight Game Streaming Project/"
 
+        ".local/share/typst"
       ];
       # allowOther = true;
       files = [
@@ -208,6 +209,12 @@
         "rwth-x" = {
           user = "ap472322";
           hostname = "login23-x-1.hpc.itc.rwth-aachen.de";
+          identityFile = "~/.ssh/id_ed25519";
+          setEnv = "TERM=xterm-256color";
+        };
+        "heisenberg" = {
+          user = "Budden";
+          hostname = "134.130.95.147";
           identityFile = "~/.ssh/id_ed25519";
           setEnv = "TERM=xterm-256color";
         };
