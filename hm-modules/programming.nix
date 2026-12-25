@@ -79,7 +79,6 @@ in
               mechatroner.rainbow-csv
               streetsidesoftware.code-spell-checker
               myriad-dreamin.tinymist
-              tomoki1207.pdf
               redhat.vscode-yaml
               # Nix
               arrterian.nix-env-selector
