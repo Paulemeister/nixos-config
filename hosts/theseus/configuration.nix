@@ -17,6 +17,7 @@ in
     inputs.impermanence.nixosModules.impermanence
     inputs.sidewinderd.nixosModules.sidewinderd
     inputs.stylix.nixosModules.stylix
+    inputs.bootvine.nixosModules.default
     # "${self}/overlays/kgx-stylix-patch.nix"
     ./hardware-configuration.nix
   ];
@@ -43,6 +44,7 @@ in
   # rocmOverrideGfx = "10.3.0";
   # };
 
+  services.bootvine.enable = true;
   services.xserver.videoDrivers = [ "amdgpu" ];
 
   hardware.graphics = {
